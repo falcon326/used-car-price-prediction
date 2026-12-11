@@ -5,7 +5,7 @@
 
 Due to file size and licensing best practices, the raw dataset is not hosted directly in this GitHub repository.
 
-## 📥 Download Source
+## Download Source
 
 You can download the original dataset directly from Kaggle:
 
