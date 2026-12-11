@@ -4,7 +4,7 @@ An end-to-end machine learning regression pipeline and interactive prediction in
 
 ---
 
-## 💡 Motivation & Problem Statement
+## Motivation & Problem Statement
 
 Pricing a used car accurately is a common challenge in the automotive market. Sellers frequently encounter skepticism when their listing is priced too low (*"Is there a hidden mechanical issue?"*) or pushback when it is priced too high (*"Why is it so expensive compared to similar listings?"*).
 
@@ -14,7 +14,7 @@ Although major automotive platforms (such as *arabam.com*) already offer automat
 
 ---
 
-## 📊 Dataset Overview
+## Dataset Overview
 
 This project uses real-world used car listing data sourced from Kaggle (`arabam.com` dataset).  
 To keep the repository lightweight, the raw CSV file is not tracked in Git. Please refer to [`dataset/README.md`](dataset/README.md) for direct download instructions and dataset structure details.
@@ -24,7 +24,7 @@ To keep the repository lightweight, the raw CSV file is not tracked in Git. Plea
 
 ---
 
-## ⚙️ Methodology & Pipeline Architecture
+## Methodology & Pipeline Architecture
 
 To prevent data leakage and ensure reproducibility, all preprocessing and modeling steps are encapsulated within a **Scikit-Learn Pipeline**:
 
@@ -45,7 +45,7 @@ To prevent data leakage and ensure reproducibility, all preprocessing and modeli
 
 ---
 
-## 📈 Key Results & Findings
+## Key Results & Findings
 
 * **Best Performing Model:** **Random Forest Regressor** achieved the lowest MAE/RMSE and highest $R^2$ score, successfully capturing non-linear interactions between vehicle age, mileage, and brand/model segments.
 * **Actual vs. Predicted Alignment (y = x):** Predictions cluster tightly around the ideal $y = x$ diagonal, particularly in the high-volume mid-range market segment. Slight variance increases appear only in the ultra-luxury segment due to limited sample density.
@@ -54,7 +54,7 @@ To prevent data leakage and ensure reproducibility, all preprocessing and modeli
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Language:** Python 3
 * **Data Manipulation & Analysis:** Pandas, NumPy
@@ -64,7 +64,7 @@ To prevent data leakage and ensure reproducibility, all preprocessing and modeli
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Clone the repository:**
    ```bash
