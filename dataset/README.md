@@ -22,6 +22,8 @@ You can download the original dataset directly from Kaggle:
    ├── dataset/
    │   ├── README.md
    │   └── <downloaded-dataset-file>.csv
+   ├── LICENCE
+   ├── README.md
    ├── ikinci_El_Arac_Fiyat_Tahmini.pdf
-   ├── ikinci_el_arac_fiyat_tahmini.ipynb
-   └── README.md
+   └── ikinci_el_arac_fiyat_tahmini.ipynb
+
